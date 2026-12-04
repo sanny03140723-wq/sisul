@@ -1,0 +1,283 @@
+[
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/1",
+    "title": "매장 구인 안내",
+    "snippet": "청계천 근처 카페 직원 채용",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/2",
+    "title": "아침에 걸은 청계천",
+    "snippet": "청계천 산책로는 깨끗하고 쾌적해서 추천합니다",
+    "source_date": "2026-11-25"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/3",
+    "title": "산책과 식당 방문 후기",
+    "snippet": "청계천 산책로는 깨끗했지만 근처 식당 직원은 불친절해서 실망했다",
+    "source_date": "2026-11-23"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/4",
+    "title": "어두운 밤길",
+    "snippet": "청계천 산책로 조명이 고장 나서 야간 이용이 불편하다",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/5",
+    "title": "홀 직원 모집",
+    "snippet": "청계천 인근 식당 홀 직원 채용, 주 5일",
+    "source_date": "2026-11-20"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/6",
+    "title": "국밥집 후기",
+    "snippet": "청계천 옆 식당 국물이 정말 맛있었다",
+    "source_date": "2026-11-21"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/7",
+    "title": "밤 산책이 편해졌어요",
+    "snippet": "청계천 산책로 조명이 밝아져 밤에 걷기 편해졌다",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/8",
+    "title": "청계천 관리 인력에 바라는 점",
+    "snippet": "청계천은 관리 인력이 부족해서 불편하다. 추가 채용이 필요하다",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "news",
+    "url": "https://example.invalid/opinion/9",
+    "title": "산책로 일부 통제 안내",
+    "snippet": "청계천 산책로 일부를 10일부터 통제한다",
+    "source_date": "2026-11-22"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/10",
+    "title": "풍경과 산책로 냄새",
+    "snippet": "청계천 풍경은 좋은데 산책로 악취는 심했다",
+    "source_date": "2026-11-19"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/11",
+    "title": "어제 저녁에 다녀왔어요",
+    "snippet": "어제 청계천 이용해 봤는데…",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "cheonggyecheon",
+      "seoul-bike"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/12",
+    "title": "청계천 산책 후 따릉이로 귀가",
+    "snippet": "청계천은 걷기 좋았는데 따릉이는 반납이 안 돼서 불편했다",
+    "source_date": "2026-11-17"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "news",
+    "url": "https://example.invalid/opinion/13",
+    "title": "청계천 관리 인력 모집",
+    "snippet": "공단이 청계천 산책로를 관리할 인력을 모집한다고 밝혔다.",
+    "source_date": "2026-11-13"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "news",
+    "url": "https://example.invalid/opinion/14",
+    "title": "야간 이용자 의견",
+    "snippet": "이용자는 청계천 안내판이 작아서 길을 찾기 어렵다고 말했다.",
+    "source_date": "2026-11-16"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/15",
+    "title": "주말의 청계천",
+    "snippet": "주말 청계천 산책로에 쉴 곳이 많아서 어르신과 걷기 편했다.",
+    "source_date": "2026-11-14"
+  },
+  {
+    "facilities": [
+      "cheonggyecheon"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/3",
+    "title": "산책과 식당 방문 후기",
+    "snippet": "청계천 산책로는 깨끗했지만 근처 식당 직원은 불친절해서 실망했다",
+    "source_date": "2026-11-23"
+  },
+  {
+    "facilities": [
+      "seoul-bike"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/17",
+    "title": "아침 출근길 따릉이",
+    "snippet": "따릉이 대여소가 역 가까이에 있어서 출근이 편해졌다.",
+    "source_date": "2026-11-25"
+  },
+  {
+    "facilities": [
+      "seoul-bike"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/18",
+    "title": "자전거 반납 문제",
+    "snippet": "따릉이 반납 거치대가 자꾸 잠기지 않아 불안했다.",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "seoul-bike"
+    ],
+    "channel": "news",
+    "url": "https://example.invalid/opinion/19",
+    "title": "공공자전거 대여소 점검 공지",
+    "snippet": "공단은 공공자전거 대여소 세 곳을 정기 점검한다.",
+    "source_date": "2026-11-22"
+  },
+  {
+    "facilities": [
+      "seoul-bike"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/20",
+    "title": "주말 한강 라이딩",
+    "snippet": "따릉이는 저렴해서 좋지만 차체가 무거워 끌고 가기 힘들었다.",
+    "source_date": "2026-11-18"
+  },
+  {
+    "facilities": [
+      "seoul-bike"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/21",
+    "title": "알림이 왔는데요",
+    "snippet": "방금 따릉이 반납 알림을 받았는데…",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "seoul-bike"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/22",
+    "title": "신제품 체험단 모집",
+    "snippet": "따릉이 대여소 앞 매장에서 신형 자전거를 할인 판매합니다.",
+    "source_date": "2026-11-15"
+  },
+  {
+    "facilities": [
+      "gocheok-dome"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/23",
+    "title": "야구 관람 후 좌석 후기",
+    "snippet": "고척돔에서 경기는 재밌었는데 좌석은 좁아 불편했다",
+    "source_date": "2026-11-25"
+  },
+  {
+    "facilities": [
+      "gocheok-dome"
+    ],
+    "channel": "cafe",
+    "url": "https://example.invalid/opinion/24",
+    "title": "처음 간 고척스카이돔",
+    "snippet": "고척스카이돔 안내 직원이 친절해서 좌석을 쉽게 찾았다.",
+    "source_date": null
+  },
+  {
+    "facilities": [
+      "gocheok-dome"
+    ],
+    "channel": "news",
+    "url": "https://example.invalid/opinion/25",
+    "title": "고척돔 입장 시간 안내",
+    "snippet": "고척돔은 경기 당일 오후 네 시에 관람객 입장을 시작한다.",
+    "source_date": "2026-11-20"
+  },
+  {
+    "facilities": [
+      "gocheok-dome"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/26",
+    "title": "승리의 홈런",
+    "snippet": "고척돔에서 본 끝내기 홈런이 정말 멋졌다.",
+    "source_date": "2026-11-18"
+  },
+  {
+    "facilities": [
+      "gocheok-dome"
+    ],
+    "channel": "blog",
+    "url": "https://example.invalid/opinion/27",
+    "title": "편의시설 이용 후기",
+    "snippet": "고척돔 화장실은 깨끗했는데 매표 줄이 너무 길어서 지쳤다.",
+    "source_date": "2026-11-16"
+  },
+  {
+    "facilities": [
+      "gocheok-dome"
+    ],
+    "channel": "news",
+    "url": "https://example.invalid/opinion/28",
+    "title": "경기장 접근성에 관한 이용자 의견",
+    "snippet": "관람객은 고척돔 휠체어 이동 경로가 잘 표시되어 편리했다고 말했다.",
+    "source_date": "2026-11-15"
+  }
+]

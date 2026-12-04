@@ -1,0 +1,124 @@
+{
+ "measured_on": [
+  "labels_live_dev",
+  "labels_live_v2_dev",
+  "labels_live_blog_dev",
+  "labels_live_cafe_dev",
+  "labels_live_news_dev"
+ ],
+ "thresholds": {
+  "high": 0.6,
+  "medium": 0.4
+ },
+ "min_samples": 8,
+ "cells": {
+  "blog|clause|mixed": {
+   "precision": 0.091,
+   "n": 11,
+   "from": "blog|clause|mixed",
+   "tier": "low"
+  },
+  "blog|clause|negative": {
+   "precision": 0.286,
+   "n": 14,
+   "from": "blog|clause|negative",
+   "tier": "low"
+  },
+  "blog|clause|positive": {
+   "precision": 0.545,
+   "n": 22,
+   "from": "blog|clause|positive",
+   "tier": "medium"
+  },
+  "blog|critic|negative": {
+   "precision": 0.4,
+   "n": 50,
+   "from": "blog|*|*",
+   "tier": "medium"
+  },
+  "cafe|clause|mixed": {
+   "precision": 0.413,
+   "n": 46,
+   "from": "cafe|clause|*",
+   "tier": "medium"
+  },
+  "cafe|clause|negative": {
+   "precision": 0.263,
+   "n": 19,
+   "from": "cafe|clause|negative",
+   "tier": "low"
+  },
+  "cafe|clause|positive": {
+   "precision": 0.5,
+   "n": 24,
+   "from": "cafe|clause|positive",
+   "tier": "medium"
+  },
+  "cafe|critic|negative": {
+   "precision": 0.541,
+   "n": 85,
+   "from": "cafe|*|*",
+   "tier": "medium"
+  },
+  "cafe|defect|negative": {
+   "precision": 0.632,
+   "n": 19,
+   "from": "cafe|defect|negative",
+   "tier": "high"
+  },
+  "cafe|flood|negative": {
+   "precision": 0.75,
+   "n": 16,
+   "from": "cafe|flood|negative",
+   "tier": "high"
+  },
+  "news|clause|mixed": {
+   "precision": 0.0,
+   "n": 9,
+   "from": "news|clause|mixed",
+   "tier": "low"
+  },
+  "news|clause|negative": {
+   "precision": 0.227,
+   "n": 22,
+   "from": "news|clause|negative",
+   "tier": "low"
+  },
+  "news|clause|positive": {
+   "precision": 0.25,
+   "n": 24,
+   "from": "news|clause|positive",
+   "tier": "low"
+  },
+  "news|complaint|negative": {
+   "precision": 0.495,
+   "n": 196,
+   "from": "news|*|*",
+   "tier": "medium"
+  },
+  "news|critic|negative": {
+   "precision": 0.73,
+   "n": 37,
+   "from": "news|critic|negative",
+   "tier": "high"
+  },
+  "news|critical|negative": {
+   "precision": 0.579,
+   "n": 19,
+   "from": "news|critical|negative",
+   "tier": "medium"
+  },
+  "news|defect|negative": {
+   "precision": 0.673,
+   "n": 52,
+   "from": "news|defect|negative",
+   "tier": "high"
+  },
+  "news|flood|negative": {
+   "precision": 0.385,
+   "n": 26,
+   "from": "news|flood|negative",
+   "tier": "low"
+  }
+ }
+}

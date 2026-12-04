@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>원문 글 목록 · 서울시설공단 시민 여론 관제</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/monitor.css">
+  <script defer src="/posts.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/monitor" aria-label="시민 여론 관제로 돌아가기">
+        <img src="/assets/ci1.png" alt="서울시설공단" class="logo">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-title">시민 여론 관제<small>Public Opinion Monitor</small></span>
+      </a>
+      <nav class="top-actions" aria-label="조회 조건">
+        <div class="segmented" role="radiogroup" aria-label="집계 기간">
+          <button type="button" role="radio" data-days="1">1일</button>
+          <button type="button" role="radio" data-days="7">7일</button>
+          <button type="button" role="radio" data-days="14" aria-checked="true">14일</button>
+          <button type="button" role="radio" data-days="30">30일</button>
+        </div>
+        <a class="pill-link" id="back-link" href="/monitor"><span aria-hidden="true">←</span> 대시보드</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <h1>원문 글 목록</h1>
+      <p class="sub" id="period">불러오는 중…</p>
+    </section>
+    <section class="filters" aria-label="목록 조건">
+      <div class="tabs" id="status-tabs" role="group" aria-label="판정"></div>
+      <select class="select" id="channel" aria-label="채널">
+        <option value="">전체 채널</option><option value="news">뉴스</option><option value="blog">블로그</option><option value="cafe">카페</option>
+      </select>
+      <select class="select" id="facility" aria-label="사업·시설"><option value="">전체 사업</option></select>
+      <label class="switch" title="판정 규칙별로 정답 표본에서 측정한 정확도가 40% 미만인 부정 판정을 집계에서 뺍니다">
+          <input type="checkbox" id="confident" checked><span class="track" aria-hidden="true"><i></i></span><span>확실한 부정 의견만</span>
+        </label>
+      <form class="search" id="search" role="search">
+        <select class="select" id="by" aria-label="검색 범위" title="제목·요약: 글 제목과 요약에서 찾습니다. 판정 근거 단어: 대시보드 키워드 그래프와 같은 기준(판정 근거 구절의 단어)으로 찾습니다.">
+          <option value="">제목·요약</option><option value="word">판정 근거 단어</option>
+        </select>
+        <input type="search" id="q" maxlength="40" placeholder="검색어 (예: 정체, 주차)" aria-label="검색어">
+        <button type="submit" class="search-btn">검색</button>
+      </form>
+    </section>
+    <section class="active-filters" id="active" aria-label="적용된 조건" hidden></section>
+    <section class="post-list" id="list" aria-live="polite"></section>
+    <nav class="pager" aria-label="페이지">
+      <button type="button" id="prev">이전</button><span id="page-info"></span><button type="button" id="next">다음</button>
+    </nav>
+    <footer class="notes">판정 근거 구절은 규칙 분류기가 찾은 문장입니다. 오판이 있을 수 있으니 제목을 눌러 원문을 확인하세요.</footer>
+  </main>
+</body>
+</html>

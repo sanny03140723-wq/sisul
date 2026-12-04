@@ -1,0 +1,13 @@
+dataset,facility_id,channel,url,title,snippet,gold_status
+synthetic,cheonggyecheon,cafe,https://example.invalid/eval/1,청계천 근처 카페 직원 채용,매장 주소는 청계천 근처입니다.,irrelevant
+synthetic,cheonggyecheon,blog,https://example.invalid/eval/2,청계천 산책로,산책로는 깨끗했지만 근처 식당 직원은 불친절해서 실망했다.,positive
+synthetic,cheonggyecheon,news,https://example.invalid/eval/3,청계천 통행 안내,산책로 일부를 10일부터 통제한다.,neutral
+synthetic,cheonggyecheon,cafe,https://example.invalid/eval/4,청계천 산책로 조명이 고장,야간 이용이 불편하다.,negative
+synthetic,cheonggyecheon,blog,https://example.invalid/eval/5,청계천 풍경은 좋았는데,산책로 악취는 심했다.,mixed
+synthetic,cheonggyecheon,cafe,https://example.invalid/eval/6,어제 청계천 이용해 봤는데…,나머지는 다음 글에.,held
+synthetic,cheonggyecheon,cafe,https://example.invalid/eval/7,청계천 관리 인력이 부족하다,시설 관리가 부실해 불편하다. 추가 채용이 필요하다.,negative
+synthetic,seoul-bike,blog,https://example.invalid/eval/8,따릉이 반납이 안 됐다,청계천은 걷기 좋았는데 따릉이는 반납이 안 돼서 불편했다.,negative
+synthetic,cheonggyecheon,blog,https://example.invalid/eval/8,따릉이 반납이 안 됐다,청계천은 걷기 좋았는데 따릉이는 반납이 안 돼서 불편했다.,positive
+synthetic,gocheok-dome,blog,https://example.invalid/eval/9,고척돔 관람 후기,경기는 재밌었지만 좌석은 너무 좁아 불편했다.,negative
+synthetic,gocheok-dome,news,https://example.invalid/eval/10,고척돔에서 역전승,타자의 역전 홈런에 환호했다.,irrelevant
+synthetic,seoul-bike,cafe,https://example.invalid/eval/11,따릉이 이용 후기,대여소가 가까워서 대여하기 편리했다.,positive
